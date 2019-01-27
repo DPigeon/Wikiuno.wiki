@@ -2,17 +2,17 @@
 
 Technologies Used:
 
-Data API: 
+Data API: (Samlap12)
 
 - Arduino
 - PyMongo with Serial Communication
 
-Frontend:
+Frontend: (DPigeon)
 
 - Framework: React
 - Routes: React-Router
 
-Backend:
+Backend: (DPigeon)
 
 - NodeJS
 - Framework: Express
