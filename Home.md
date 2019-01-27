@@ -1,4 +1,4 @@
-![logo](https://user-images.githubusercontent.com/37888675/51797410-27bba080-21d1-11e9-94ed-73437021e0ae.png)
+# Wikiuno
 
 Technologies Used:
 
