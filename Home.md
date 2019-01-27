@@ -2,6 +2,11 @@
 
 Technologies Used:
 
+Data API: 
+
+- Arduino
+- PyMongo with Serial Communication
+
 Frontend:
 
 - Framework: React
@@ -12,8 +17,3 @@ Backend:
 - NodeJS
 - Framework: Express
 - Database: MongoDB
-
-Data API: 
-
-- Arduino
-- PyMongo with Serial Communication
